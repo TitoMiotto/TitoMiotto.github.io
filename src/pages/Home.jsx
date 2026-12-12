@@ -8,13 +8,17 @@ const mcpCertificates = [
   { filename: 'wicc-2026.pdf', label: 'WICC 2026' },
 ].filter(item => certificateFiles[`/public/certificados/${item.filename}`]);
 
+const CorrectorCertificates = [
+  { filename: 'conaiisi-2026.pdf', label: 'CONAIISI 2026' },
+].filter(item => certificateFiles[`/public/certificados/${item.filename}`]);
+
 const projects = [
   {
     num: '01', category: 'INVESTIGACIÓN · INTELIGENCIA ARTIFICIAL', title: 'Evaluación automática de respuestas con LLM',
     description: 'Investigación sobre el uso de modelos de lenguaje pequeños para evaluar respuestas abiertas a partir de criterios de corrección y métricas cuantitativas.',
     details: 'Responsable de la planificación y seguimiento del proyecto, investigación bibliográfica, preparación del dataset, implementación, experimentación, análisis de resultados e informes de avance. Implementación y evaluación de enfoques de fine-tuning y RAG; estudio de OCR, redes neuronales y mecanismos de atención.',
     tags: ['Python', 'LLM', 'NLP', 'Fine-tuning', 'RAG', 'Evaluación experimental'],
-    status: 'Investigación',
+    status: 'Investigación', certificates: CorrectorCertificates,
   },
   {
     num: '02', category: 'INVESTIGACIÓN · INTEGRACIÓN DE SISTEMAS', title: 'Integración de herramientas y agentes mediante MCP',

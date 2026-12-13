@@ -41,7 +41,7 @@ const projects = [
     details: 'Desarrollo individual de interfaces para clientes y administración, backend y persistencia de datos. Funcionalidades de gestión de productos, stock, usuarios, estados de pedidos y notificaciones. Proyecto en etapa final de desarrollo.',
     tags: ['JavaScript', 'Vite', 'Node.js', 'PostgreSQL', 'API', 'Carrito'],
     href: 'https://ncmhomelr.github.io/', hrefLabel: 'Ver catálogo',
-    status: 'En desarrollo',
+    status: 'Vendido - En produccion',
   },
   {
     num: '05', category: 'PROYECTO PERSONAL · GASTRONOMÍA', title: 'Sistema para restaurantes',
@@ -55,7 +55,8 @@ const projects = [
     description: 'Proyecto de software para operaciones de venta y gestión de productos en pequeños comercios.',
     details: 'Proyecto personal enfocado en el desarrollo de herramientas de gestión comercial. Información técnica, capturas y repositorio pendientes de publicación.',
     tags: ['Sistema de gestión', 'Ventas', 'Software comercial'],
-    status: 'Proyecto personal',
+    href: 'https://puntodeventa-sistema.github.io/PuntoDeVenta-Sistema/', hrefLabel: 'Ver Producto',
+    status: 'Vendido - En produccion',
   },
 ];
 
